@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 300" width="1000" height="300">
+<title>RsNest — DevOps / SRE / Security</title>
+<defs>
+<radialGradient id="sky" cx="76%" cy="48%" r="67%"><stop stop-color="#163869"/><stop offset=".54" stop-color="#101c37"/><stop offset="1" stop-color="#080f1c"/></radialGradient>
+<linearGradient id="ice" x2="1" y2=".3"><stop stop-color="#72ffde"/><stop offset=".5" stop-color="#6ceaff"/><stop offset="1" stop-color="#9d91ff"/></linearGradient>
+<linearGradient id="lid" x2=".7" y2="1"><stop stop-color="#468faf"/><stop offset=".45" stop-color="#194364"/><stop offset="1" stop-color="#132141"/></linearGradient>
+<pattern id="grid" width="80" height="40" patternUnits="userSpaceOnUse"><path d="M0 0L80 40M0 40L80 0" fill="none" stroke="#719fff" stroke-opacity=".14"/><circle cx="40" cy="20" r="1.5" fill="#709ffa" opacity=".45"/></pattern>
+<linearGradient id="fade"><stop offset=".42" stop-color="black"/><stop offset=".7" stop-color="white"/></linearGradient>
+<mask id="m"><rect width="1000" height="300" fill="url(#fade)"/></mask>
+<clipPath id="frame"><rect width="1000" height="300" rx="22"/></clipPath>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+<g id="unit" stroke-linejoin="round">
+<path d="M-112 0v24L0 80l112-56V0" fill="#122842" stroke="currentColor"/>
+<path d="M0 56v24l112-56V0" fill="#090f29" stroke="currentColor"/>
+<path d="M-112 0L0-56L112 0L0 56Z" fill="url(#lid)" stroke="currentColor" stroke-width="2"/>
+<path d="M-94 0L0-47L94 0L0 47Z" fill="none" stroke="currentColor" opacity=".45"/>
+<g fill="currentColor" transform="matrix(1 .5 0 1 -98 19)"><circle r="3"/><circle cx="11" r="3"/><circle cx="22" r="3"/><rect x="41" y="-2" width="44" height="4" rx="2" opacity=".5"/></g>
+<path d="M14 61l84-42" stroke="currentColor" stroke-width="9" filter="url(#glow)"/>
+<path d="M14 61l84-42" stroke="currentColor" stroke-width="4" stroke-dasharray="3 4"/>
+</g>
+<style>@keyframes flow{to{stroke-dashoffset:-400}}@media(prefers-reduced-motion:no-preference){.flow{animation:flow 6s linear infinite}}</style>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="300" fill="url(#sky)"/>
+<rect width="1000" height="300" fill="url(#grid)" mask="url(#m)"/>
+<g fill="none" stroke="url(#ice)" stroke-width="2">
+<g opacity=".4"><path id="routes" d="M480 40l120 60 40-20 120 60 120-60 40 20 120-60M480 260l120-60 40 20 120-60 120 60 40-20 120 60M560 0l200 100 200-100M560 300l200-100 200 100"/>
+</g><use xlink:href="#routes" class="flow" stroke-dasharray="26 174" stroke-width="3" opacity="1"/>
+</g>
+<g fill="#91ffea"><circle cx="600" cy="100" r="4"/><circle cx="600" cy="200" r="4"/></g>
+<g fill="#b5acff"><circle cx="920" cy="100" r="4"/><circle cx="920" cy="200" r="4"/></g>
+<g transform="translate(760 90)">
+<use xlink:href="#unit" y="106" color="#998aff"/>
+<use xlink:href="#unit" y="53" color="#4dcfff"/>
+<use xlink:href="#unit" color="#77ffe5"/>
+<path d="M-39-5L-9 10L-6-12L24 3M17 15L43 2" stroke="#8fffea" stroke-width="12" filter="url(#glow)"/>
+<path d="M-39-5L-9 10L-6-12L24 3M17 15L43 2" fill="none" stroke="#dafffa" stroke-width="6" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="54" y="183" font-size="118" font-weight="bold" letter-spacing="-7" fill="#f3f8ff">Rs<tspan fill="url(#ice)">Nest</tspan></text>
+<text x="61" y="238" fill="#ceddf5" font-size="27" letter-spacing="2">DevOps<tspan fill="#68f5dc"> / </tspan>SRE<tspan fill="#68f5dc"> / </tspan>Security</text>
+</g>
+<path d="M61 58l12 9-12 9m18 0h18" stroke="#77ffe5" stroke-width="4" fill="none"/>
+<text x="114" y="73" font-family="monospace" font-size="17" letter-spacing="3" fill="#92bbd7">INFRASTRUCTURE</text>
+</g></svg>
